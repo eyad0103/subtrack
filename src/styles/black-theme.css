@@ -1,0 +1,47 @@
+[data-theme="black"] {
+  --bg: #000000;
+  --bg-raised: #000000;
+  --bg-elevated: #050505;
+  --bg-hover: #101010;
+  --bg-active: #161616;
+  --border: #1b1b1b;
+  --border-strong: #2b2b2b;
+  --text: #f5f5f5;
+  --text-muted: #9a9a9a;
+  --text-soft: #6e6e6e;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.8), 0 6px 16px rgba(0, 0, 0, 0.7);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.9), 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+[data-theme="black"] ::-webkit-scrollbar-thumb { background: #1c1c1c; }
+[data-theme="black"] ::-webkit-scrollbar-thumb:hover { background: #2b2b2b; }
+[data-theme="black"] .btn-secondary:hover:not(:disabled),
+[data-theme="black"] .input:hover { border-color: #333333; }
+[data-theme="black"] .sidebar { background: #000000; }
+[data-theme="black"] .topbar { background: rgba(0, 0, 0, 0.92); }
+[data-theme="black"] .brand-mark { background: #050505; border-color: #1f1f1f; }
+[data-theme="black"] .plan-card { background: #050505; border-color: #1f1f1f; }
+[data-theme="black"] .plan-bar { background: #1a1a1a; }
+[data-theme="black"] .mobile-bar { background: rgba(0, 0, 0, 0.96); }
+
+[data-theme="black"] .avatar { background: #050505; border-color: #1f1f1f; color: var(--text-muted); }
+[data-theme="black"] .toast { background: #050505; border-color: #242424; }
+[data-theme="black"] .modal-overlay { background: rgba(0, 0, 0, 0.78); }
+[data-theme="black"] .modal { background: #000000; border-color: #242424; }
+[data-theme="black"] .empty-icon { background: #050505; border-color: #1f1f1f; }
+[data-theme="black"] .seg { background: #000000; }
+[data-theme="black"] .seg-btn.active,
+[data-theme="black"] .view-btn.active { background: #161616; }
+[data-theme="black"] .sub-card { background: #000000; border-color: #1b1b1b; }
+[data-theme="black"] .sub-card:hover { background: #070707; border-color: #2b2b2b; }
+[data-theme="black"] .sub-card-foot { border-top-color: #1b1b1b; }
+[data-theme="black"] .calc-card { background: #050505; border-color: #1b1b1b; }
+[data-theme="black"] .cal-dow { background: #050505; }
+[data-theme="black"] .cal-cell:hover { background: #0a0a0a; }
+[data-theme="black"] .cal-cell.outside { background: #000000; }
+[data-theme="black"] .cal-cell.selected { background: #0a100e; }
+[data-theme="black"] .cal-pill { background: #0a0a0a; border-color: #242424; }
+[data-theme="black"] .day-item { background: #050505; border-color: #1b1b1b; }
+[data-theme="black"] .setting-row { border-bottom-color: #1b1b1b; }
+[data-theme="black"] .toggle { background: #262626; }
+[data-theme="black"] .plan-option { background: #000000; border-color: #1b1b1b; }
